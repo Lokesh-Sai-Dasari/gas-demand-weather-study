@@ -15,7 +15,7 @@ Built with AI pair-programming (Claude Code); I reviewed and ran it.
 | Straight line on cold, one per state | 10.1% | **4.4%** |
 | Boosted trees (scikit-learn), all states together | **5.9%** | 5.0% |
 
-The straight line is the best method in winter, when it matters most, and it is much easier to explain. It loses in summer, when gas use hardly depends on cold.
+The straight line is the best method in winter, when it matters most, and it is much easier to explain. It loses to the trees over the rest of the year, when gas use depends less on cold.
 
 **Most states use less gas for the same cold.** Comparing 2021-2025 with 2005-2009, the gas used per customer per degree of cold fell by 7.2% in the median state. The drop is clear in 28 states, 17 could be chance, and 3 went up (Georgia, New York and Maine).
 
